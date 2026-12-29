@@ -1,0 +1,5 @@
+Cinema Ticket Bookings Summary
+Number of bookings: 10
+Total ticket value: 28800.00 tenge
+Smallest ticket price: 1500.00 tenge
+Largest ticket price: 4500.00 tenge

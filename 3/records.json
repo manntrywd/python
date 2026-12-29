@@ -1,0 +1,72 @@
+[
+    {
+        "name": "Alina",
+        "category": "comedy",
+        "status": "confirmed",
+        "value": 2500.0,
+        "code": "COM-101"
+    },
+    {
+        "name": "Daniyar",
+        "category": "action",
+        "status": "confirmed",
+        "value": 3500.0,
+        "code": "ACT-102"
+    },
+    {
+        "name": "Madina",
+        "category": "drama",
+        "status": "cancelled",
+        "value": 1800.0,
+        "code": "DRA-103"
+    },
+    {
+        "name": "Timur",
+        "category": "sci-fi",
+        "status": "confirmed",
+        "value": 4200.0,
+        "code": "SCI-104"
+    },
+    {
+        "name": "Alina",
+        "category": "action",
+        "status": "cancelled",
+        "value": 2000.0,
+        "code": "ACT-105"
+    },
+    {
+        "name": "Sanzhar",
+        "category": "comedy",
+        "status": "confirmed",
+        "value": 1500.0,
+        "code": "COM-106"
+    },
+    {
+        "name": "Timur",
+        "category": "drama",
+        "status": "cancelled",
+        "value": 2800.0,
+        "code": "DRA-107"
+    },
+    {
+        "name": "Daniyar",
+        "category": "sci-fi",
+        "status": "confirmed",
+        "value": 4500.0,
+        "code": "SCI-108"
+    },
+    {
+        "name": "Madina",
+        "category": "comedy",
+        "status": "cancelled",
+        "value": 2500.0,
+        "code": "COM-109"
+    },
+    {
+        "name": "Alina",
+        "category": "drama",
+        "status": "confirmed",
+        "value": 3500.0,
+        "code": "DRA-110"
+    }
+]

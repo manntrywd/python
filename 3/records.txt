@@ -1,0 +1,11 @@
+Alina; comedy; confirmed; 2500; COM-101
+Daniyar; action; confirmed; 3500; ACT-102
+Madina; drama; cancelled; 1800; DRA-103
+Timur; sci-fi; confirmed; 4200; SCI-104
+Alina; action; cancelled; 2000; ACT-105
+Sanzhar; comedy; confirmed; 1500; COM-106
+Timur; drama; cancelled; 2800; DRA-107
+Daniyar; sci-fi; confirmed; 4500; SCI-108
+Madina; comedy; cancelled; 2500; COM-109
+Alina; drama; confirmed; 3500; DRA-110
+Madi; drama; confirmed; 400; DRA-104
